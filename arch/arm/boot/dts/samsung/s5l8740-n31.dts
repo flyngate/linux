@@ -23,6 +23,8 @@
 
     chosen {
         stdout-path = "serial0";
+        /* passed through by U-Boot (its "bootargs" env is unset) */
+        bootargs = "console=tty0 console=ttySAC0,115200 earlyprintk nohlt loglevel=7";
     };
 
     nclk: external_clock {
